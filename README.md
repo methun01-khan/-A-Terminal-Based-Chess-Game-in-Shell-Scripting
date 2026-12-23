@@ -1,9 +1,11 @@
 # -A-Terminal-Based-Chess-Game-in-Shell-Scripting
+<img width="866" height="536" alt="chessgame-1" src="https://github.com/user-attachments/assets/db549d20-c563-4612-981f-259552bdbb78" />
+<img width="825" height="814" alt="chessgame-3" src="https://github.com/user-attachments/assets/6144d363-f60d-4371-a980-d7aabc7f1b24" />
+<img width="854" height="871" alt="chessgame-2" src="https://github.com/user-attachments/assets/0f708ba3-9a0c-4e0d-827d-973df9a380cb" />
+<img width="920" height="876" alt="chessgame-4" src="https://github.com/user-attachments/assets/6741e2a3-980f-4953-ab73-63a23d965c9e" />
+<img width="871" height="891" alt="chessgame-5" src="https://github.com/user-attachments/assets/67500b42-161a-434f-9d62-a8fcbbd1e868" />
 
-https://img.shields.io/badge/Shell-Bash-4EAA25?logo=gnubash&logoColor=white
-https://img.shields.io/badge/Platform-Linux-blue?logo=linux&logoColor=white
-https://img.shields.io/badge/License-Academic-lightgrey
-https://img.shields.io/badge/Dependencies-None-brightgreen
+
 
 A complete, rule-compliant chess game running entirely in the Linux terminal—no graphics, no external libraries, just Shell Scripting.
 
